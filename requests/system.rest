@@ -1,0 +1,10 @@
+@service = http://localhost:3003
+
+###
+
+GET {{service}}/system/health HTTP/1.1
+content-type: application/json
+
+### Get Version
+GET {{service}}/system/version HTTP/1.1
+content-type: application/json
